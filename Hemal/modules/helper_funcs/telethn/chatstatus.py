@@ -24,8 +24,8 @@ SOFTWARE.
 
 from telethon.tl.types import ChannelParticipantsAdmins
 
-from Exon import DRAGONS
-from Exon.modules.helper_funcs.telethn import IMMUNE_USERS, telethn
+from Hemal import DRAGONS
+from Hemal.modules.helper_funcs.telethn import IMMUNE_USERS, telethn
 
 
 async def user_is_ban_protected(user_id: int, message):

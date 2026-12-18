@@ -32,8 +32,8 @@ from pyrate_limiter import (
 from telegram import Update
 from telegram.ext import CommandHandler, Filters, MessageHandler, RegexHandler
 
-import Exon.modules.sql.blacklistusers_sql as sql
-from Exon import DEMONS, DEV_USERS, DRAGONS, TIGERS, WOLVES
+import Hemal.modules.sql.blacklistusers_sql as sql
+from Hemal import DEMONS, DEV_USERS, DRAGONS, TIGERS, WOLVES
 
 CMD_STARTERS = ("/", "!", "-", "?")
 

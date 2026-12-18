@@ -38,10 +38,10 @@ from telegram.inline.inlinekeyboardmarkup import InlineKeyboardMarkup
 from telegram.update import Update
 from telegram.utils.helpers import mention_html
 
-from Exon import dispatcher
-from Exon.modules.helper_funcs.chat_status import bot_admin, user_can_restrict_no_reply
-from Exon.modules.helper_funcs.decorators import Exoncallback
-from Exon.modules.log_channel import loggable
+from Hemal import dispatcher
+from Hemal.modules.helper_funcs.chat_status import bot_admin, user_can_restrict_no_reply
+from Hemal.modules.helper_funcs.decorators import Exoncallback
+from Hemal.modules.log_channel import loggable
 
 
 def chat_join_req(upd: Update, ctx: CallbackContext):

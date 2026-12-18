@@ -34,8 +34,8 @@ from Abg.helpers.human_read import get_readable_time
 from pyrogram import filters
 from pyrogram.enums import MessageEntityType
 
-from Exon import Abishnoi as app
-from Exon.modules.no_sql.afk_db import is_afk, remove_afk
+from Hemal import Abishnoi as app
+from Hemal.modules.no_sql.afk_db import is_afk, remove_afk
 
 chat_watcher_group = 1
 

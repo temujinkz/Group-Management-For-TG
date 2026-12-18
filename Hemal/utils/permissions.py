@@ -27,8 +27,8 @@ from functools import wraps
 from pyrogram.errors.exceptions.forbidden_403 import ChatWriteForbidden
 from pyrogram.types import Message
 
-from Exon import DRAGONS, Abishnoi
-from Exon.utils.pluginhelp import member_permissions
+from Hemal import DRAGONS, Abishnoi
+from Hemal.utils.pluginhelp import member_permissions
 
 
 async def authorised(func, subFunc2, client, message, *args, **kwargs):

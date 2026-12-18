@@ -32,8 +32,8 @@ from functools import wraps
 
 from telegram.ext import CallbackContext
 
-from Exon.modules.helper_funcs.decorators import Exoncallback, Exoncmd
-from Exon.modules.helper_funcs.misc import is_module_loaded
+from Hemal.modules.helper_funcs.decorators import Exoncallback, Exoncmd
+from Hemal.modules.helper_funcs.misc import is_module_loaded
 from ..modules.helper_funcs.anonymous import AdminPerms, user_admin
 
 FILENAME = __name__.rsplit(".", 1)[-1]
@@ -44,10 +44,10 @@ if is_module_loaded(FILENAME):
     from telegram.ext import JobQueue
     from telegram.utils.helpers import escape_markdown
 
-    from Exon import EVENT_LOGS, LOGGER, dispatcher
-    from Exon.modules.helper_funcs.chat_status import is_user_admin
-    from Exon.modules.helper_funcs.chat_status import user_admin as u_admin
-    from Exon.modules.sql import log_channel_sql as sql
+    from Hemal import EVENT_LOGS, LOGGER, dispatcher
+    from Hemal.modules.helper_funcs.chat_status import is_user_admin
+    from Hemal.modules.helper_funcs.chat_status import user_admin as u_admin
+    from Hemal.modules.sql import log_channel_sql as sql
 
 
     def loggable(func):
@@ -276,7 +276,7 @@ def log_settings(update: Update, _: CallbackContext):
     msg.reply_text("Toggle channel log settings", reply_markup=btn)
 
 
-from Exon.modules.sql import log_channel_sql as sql
+from Hemal.modules.sql import log_channel_sql as sql
 
 
 @Exoncallback(pattern=r"log_tog_.*")
@@ -323,7 +323,7 @@ __mod_name__ = "𝐋ᴏɢs "
 
 # ғᴏʀ ʜᴇʟᴘ ᴍᴇɴᴜ
 
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

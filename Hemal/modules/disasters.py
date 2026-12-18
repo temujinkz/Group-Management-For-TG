@@ -35,10 +35,10 @@ from telegram import ParseMode, TelegramError, Update
 from telegram.ext import CallbackContext, CommandHandler
 from telegram.utils.helpers import mention_html
 
-from Exon import DEMONS, DEV_USERS, DRAGONS, OWNER_ID, TIGERS, WOLVES, dispatcher
-from Exon.modules.helper_funcs.chat_status import dev_plus, sudo_plus, whitelist_plus
-from Exon.modules.helper_funcs.extraction import extract_user
-from Exon.modules.log_channel import gloggable
+from Hemal import DEMONS, DEV_USERS, DRAGONS, OWNER_ID, TIGERS, WOLVES, dispatcher
+from Hemal.modules.helper_funcs.chat_status import dev_plus, sudo_plus, whitelist_plus
+from Hemal.modules.helper_funcs.extraction import extract_user
+from Hemal.modules.log_channel import gloggable
 
 ELEVATED_USERS_FILE = os.path.join(os.getcwd(), "Exon/elevated_users.json")
 
@@ -590,7 +590,7 @@ __handlers__ = [
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

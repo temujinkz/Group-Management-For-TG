@@ -40,7 +40,11 @@ from telethon.tl.custom import Message
 from telethon.tl.types import MessageService
 from telethon.utils import get_display_name, get_peer_id
 
-from Exon.events import register
+from Hemal import DEV_USERS
+
+# Backgrounds picked by `/q random`.
+QUOTE_BACKGROUNDS = ["black", "white", "#1b1429", "#162447", "#1f4068", "#e43f5a", "#2d6a4f", "#6a4c93"]
+from Hemal.events import register
 
 ##api
 
@@ -116,7 +120,7 @@ class Quotly:
         is_fwd = event.fwd_from
         name = None
         last_name = None
-        if sender and sender.id not in DEVLIST:
+        if sender and sender.id not in DEV_USERS:
             id_ = get_peer_id(sender)
             name = get_display_name(sender)
         elif not is_fwd:
@@ -237,7 +241,7 @@ async def async_searcher(
     try:
         import aiohttp
     except ImportError as e:
-        raise DependencyMissingError(
+        raise ImportError(
             "'aiohttp' is not installed!\nthis function requires aiohttp to be installed."
         ) from e
     async with aiohttp.ClientSession(headers=headers) as client:
@@ -397,7 +401,7 @@ async def quott_(event):
         else:
             match = match[0]
     if match == "random":
-        match = choice(all_col)
+        match = choice(QUOTE_BACKGROUNDS)
     try:
         file = await quotly.create_quotly(
             reply_, bg=match, reply=replied_to, sender=user
@@ -412,7 +416,7 @@ async def quott_(event):
 
 __mod_name__ = "𝐐ᴜᴏᴛʟʏ"
 
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

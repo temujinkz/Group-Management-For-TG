@@ -32,8 +32,8 @@ import threading
 
 from sqlalchemy import Boolean, Column, Integer, String, UnicodeText, distinct, func
 
-from Exon.modules.helper_funcs.msg_types import Types
-from Exon.modules.sql import BASE, SESSION
+from Hemal.modules.helper_funcs.msg_types import Types
+from Hemal.modules.sql import BASE, SESSION
 
 
 class CustomFilters(BASE):

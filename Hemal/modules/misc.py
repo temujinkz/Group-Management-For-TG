@@ -34,6 +34,7 @@ import random
 import re
 from platform import python_version
 
+import requests
 import requests as r
 import wikipedia
 from psutil import boot_time, cpu_percent, disk_usage, virtual_memory
@@ -51,12 +52,12 @@ from telegram.error import BadRequest
 from telegram.ext import CallbackContext, CommandHandler, Filters
 from telegraph import Telegraph
 
-from Exon import OWNER_ID, dispatcher
-from Exon.modules.disable import DisableAbleCommandHandler
-from Exon.modules.helper_funcs.alternate import send_action, typing_action
-from Exon.modules.helper_funcs.chat_status import user_admin
-from Exon.modules.helper_funcs.decorators import Exoncmd
-from Exon.modules.helper_funcs.filters import CustomFilters
+from Hemal import OWNER_ID, dispatcher
+from Hemal.modules.disable import DisableAbleCommandHandler
+from Hemal.modules.helper_funcs.alternate import send_action, typing_action
+from Hemal.modules.helper_funcs.chat_status import user_admin
+from Hemal.modules.helper_funcs.decorators import Exoncmd
+from Hemal.modules.helper_funcs.filters import CustomFilters
 
 MARKDOWN_HELP = f"""
 Markdown is a very powerful formatting tool supported by telegram. {dispatcher.bot.first_name} has some enhancements, to make sure that \
@@ -344,7 +345,7 @@ __handlers__ = [
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

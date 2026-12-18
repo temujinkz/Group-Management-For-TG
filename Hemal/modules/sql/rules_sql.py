@@ -30,7 +30,7 @@ import threading
 
 from sqlalchemy import Column, String, UnicodeText, distinct, func
 
-from Exon.modules.sql import BASE, SESSION
+from Hemal.modules.sql import BASE, SESSION
 
 
 class Rules(BASE):

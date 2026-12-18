@@ -31,9 +31,9 @@ from pyrogram.types import CallbackQuery
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, ParseMode
 from telegram.ext import CallbackQueryHandler
 
-from Exon import Abishnoi as pbot
-from Exon import BOT_NAME, OWNER_ID, OWNER_USERNAME, SUPPORT_CHAT
-from Exon import dispatcher
+from Hemal import Abishnoi as pbot
+from Hemal import BOT_NAME, OWNER_ID, OWNER_USERNAME, SUPPORT_CHAT
+from Hemal import dispatcher
 
 
 @pbot.on_callback_query()

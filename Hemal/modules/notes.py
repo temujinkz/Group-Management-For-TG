@@ -49,14 +49,14 @@ from telegram.ext import (
 )
 from telegram.utils.helpers import escape_markdown, mention_markdown
 
-import Exon.modules.sql.notes_sql as sql
-from Exon import DRAGONS, JOIN_LOGGER, LOGGER, SUPPORT_CHAT, dispatcher
-from Exon.modules.disable import DisableAbleCommandHandler
-from Exon.modules.helper_funcs.chat_status import connection_status, user_admin
-from Exon.modules.helper_funcs.handlers import MessageHandlerChecker
-from Exon.modules.helper_funcs.misc import build_keyboard, revert_buttons
-from Exon.modules.helper_funcs.msg_types import get_note_type
-from Exon.modules.helper_funcs.string_handling import escape_invalid_curly_brackets
+import Hemal.modules.sql.notes_sql as sql
+from Hemal import DRAGONS, JOIN_LOGGER, LOGGER, SUPPORT_CHAT, dispatcher
+from Hemal.modules.disable import DisableAbleCommandHandler
+from Hemal.modules.helper_funcs.chat_status import connection_status, user_admin
+from Hemal.modules.helper_funcs.handlers import MessageHandlerChecker
+from Hemal.modules.helper_funcs.misc import build_keyboard, revert_buttons
+from Hemal.modules.helper_funcs.msg_types import get_note_type
+from Hemal.modules.helper_funcs.string_handling import escape_invalid_curly_brackets
 
 FILE_MATCHER = re.compile(r"^###file_id(!photo)?###:(.*?)(?:\s|$)")
 STICKER_MATCHER = re.compile(r"^###sticker(!photo)?###:")
@@ -596,7 +596,7 @@ dispatcher.add_handler(CLEARALL_BTN)
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

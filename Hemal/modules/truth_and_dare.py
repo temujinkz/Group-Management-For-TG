@@ -30,8 +30,8 @@ SOFTWARE.
 
 import requests
 
-from Exon import SUPPORT_CHAT
-from Exon.events import register as abishnoi
+from Hemal import SUPPORT_CHAT
+from Hemal.events import register as abishnoi
 
 
 @abishnoi(pattern="[/!]dare")
@@ -56,7 +56,7 @@ async def _(asux):
 
 __mod_name__ = "𝐓ʀᴜᴛʜ-Dᴀʀᴇ"
 
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

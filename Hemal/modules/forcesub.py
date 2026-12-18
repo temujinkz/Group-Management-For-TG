@@ -32,13 +32,13 @@ from telethon.errors import ChatAdminRequiredError
 from telethon.errors.rpcerrorlist import UserNotParticipantError
 from telethon.tl.functions.channels import GetParticipantRequest
 
-from Exon import BOT_ID
-from Exon import DRAGONS as DEVS
-from Exon import OWNER_ID
-from Exon import telethn as Rani
-from Exon.events import Asuinline
-from Exon.events import register as Asubot
-from Exon.modules.no_sql import fsub_db as db
+from Hemal import BOT_ID
+from Hemal import DRAGONS as DEVS
+from Hemal import OWNER_ID
+from Hemal import telethn as Rani
+from Hemal.events import Asuinline
+from Hemal.events import register as Asubot
+from Hemal.modules.no_sql import fsub_db as db
 
 
 async def is_admin(chat_id, user_id):
@@ -175,7 +175,7 @@ __mod_name__ = "𝐅-sᴜʙ"
 # ғᴏʀ ʜᴇʟᴘ ᴍᴇɴᴜ
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

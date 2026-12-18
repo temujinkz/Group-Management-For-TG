@@ -33,8 +33,8 @@ import importlib
 from telegram import ParseMode, Update
 from telegram.ext import CallbackContext
 
-from Exon import dispatcher, telethn
-from Exon.__main__ import (
+from Hemal import dispatcher, telethn
+from Hemal.__main__ import (
     CHAT_SETTINGS,
     DATA_EXPORT,
     DATA_IMPORT,
@@ -45,8 +45,8 @@ from Exon.__main__ import (
     USER_INFO,
     USER_SETTINGS,
 )
-from Exon.modules.helper_funcs.chat_status import dev_plus, sudo_plus
-from Exon.modules.helper_funcs.decorators import Exoncmd
+from Hemal.modules.helper_funcs.chat_status import dev_plus, sudo_plus
+from Hemal.modules.helper_funcs.decorators import Exoncmd
 
 
 @Exoncmd(command="load")
@@ -214,7 +214,7 @@ __mod_name__ = "𝐌ᴏᴅᴜʟᴇs"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

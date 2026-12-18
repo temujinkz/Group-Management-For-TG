@@ -44,10 +44,10 @@ from pyrogram.types import InlineKeyboardButton, InlineKeyboardMarkup, Message
 from telegram import ParseMode, Update
 from telegram.ext import CallbackContext, CommandHandler
 
-from Exon import Abishnoi as app
-from Exon import DEV_USERS, LOGGER
-from Exon import dispatcher
-from Exon.modules.helper_funcs.chat_status import dev_plus
+from Hemal import Abishnoi as app
+from Hemal import DEV_USERS, LOGGER
+from Hemal import dispatcher
+from Hemal.modules.helper_funcs.chat_status import dev_plus
 
 namespaces = {}
 

@@ -34,11 +34,11 @@ from telegram import ParseMode, TelegramError, Update
 from telegram.error import BadRequest, Unauthorized
 from telegram.ext import CallbackContext, Filters
 
-import Exon.modules.no_sql.users_db as user_db
-from Exon import DEV_USERS, LOGGER, OWNER_ID, dispatcher
-from Exon.modules.helper_funcs.chat_status import dev_plus, sudo_plus
-from Exon.modules.helper_funcs.decorators import Exoncmd, Exonmsg
-from Exon.modules.no_sql.users_db import get_all_users
+import Hemal.modules.no_sql.users_db as user_db
+from Hemal import DEV_USERS, LOGGER, OWNER_ID, dispatcher
+from Hemal.modules.helper_funcs.chat_status import dev_plus, sudo_plus
+from Hemal.modules.helper_funcs.decorators import Exoncmd, Exonmsg
+from Hemal.modules.no_sql.users_db import get_all_users
 
 USERS_GROUP = 4
 CHAT_GROUP = 5
@@ -199,7 +199,7 @@ __mod_name__ = "𝐆-ᴄᴀsᴛ"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

@@ -26,7 +26,7 @@ import codecs
 import pickle
 from typing import Dict, List, Union
 
-from Exon.modules.no_sql import db
+from Hemal.modules.no_sql import db
 
 # SOME THINGS ARE FUCKED UP HERE, LIKE TOGGLEABLES HAVE THEIR OWN COLLECTION
 # (SHOULD FIX IT WITH SOMETHING LIKE TOGGLEDB), MOST OF THE CODE IS BAD AF

@@ -34,11 +34,11 @@ from pyrogram import filters
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, ParseMode, Update
 from telegram.ext import CallbackContext
 
-from Exon import Abishnoi as Exon
-from Exon import StartTime, dispatcher
-from Exon.modules.disable import DisableAbleCommandHandler
-from Exon.modules.helper_funcs.chat_status import sudo_plus
-from Exon.modules.stats import bot_sys_stats as nagisa
+from Hemal import Abishnoi as Exon
+from Hemal import StartTime, dispatcher
+from Hemal.modules.disable import DisableAbleCommandHandler
+from Hemal.modules.helper_funcs.chat_status import sudo_plus
+from Hemal.modules.stats import bot_sys_stats as nagisa
 
 sites_list = {
     "Telegram": "https://api.telegram.org",
@@ -160,7 +160,7 @@ __mod_name__ = "𝐏ɪɴɢ"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

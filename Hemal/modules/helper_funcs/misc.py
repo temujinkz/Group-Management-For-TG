@@ -27,6 +27,7 @@ import json
 import typing
 import zlib
 from math import ceil
+from time import sleep
 from typing import Dict, List
 from urllib.parse import urljoin, urlparse, urlunparse
 from uuid import uuid4
@@ -46,7 +47,7 @@ from telegram import (
 )
 from telegram.error import TelegramError
 
-from Exon import NO_LOAD
+from Hemal import NO_LOAD
 
 
 class EqInlineKeyboardButton(InlineKeyboardButton):

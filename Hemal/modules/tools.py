@@ -33,9 +33,9 @@ import os
 
 from telethon import types
 
-from Exon import Abishnoi as asau
-from Exon import telethn as Client
-from Exon.events import register
+from Hemal import Abishnoi as asau
+from Hemal import telethn as Client
+from Hemal.events import register
 
 TMP_DOWNLOAD_DIRECTORY = "./"
 

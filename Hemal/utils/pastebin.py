@@ -36,7 +36,7 @@ import requests
 from Crypto import Hash, Protocol, Random
 from Crypto.Cipher import AES
 
-from Exon.utils.http import post
+from Hemal.utils.http import post
 
 headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.104 Safari/537.36",

@@ -32,11 +32,11 @@ from telegram.error import BadRequest
 from telegram.ext import CallbackContext, Filters
 from telegram.utils.helpers import escape_markdown
 
-import Exon.modules.sql.rules_sql as sql
-from Exon import dispatcher
-from Exon.modules.helper_funcs.anonymous import AdminPerms, user_admin
-from Exon.modules.helper_funcs.decorators import Exoncmd
-from Exon.modules.helper_funcs.string_handling import markdown_parser
+import Hemal.modules.sql.rules_sql as sql
+from Hemal import dispatcher
+from Hemal.modules.helper_funcs.anonymous import AdminPerms, user_admin
+from Hemal.modules.helper_funcs.decorators import Exoncmd
+from Hemal.modules.helper_funcs.string_handling import markdown_parser
 
 
 @Exoncmd(command="rules", filters=Filters.chat_type.groups)
@@ -176,7 +176,7 @@ __mod_name__ = "𝐑ᴜʟᴇs"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

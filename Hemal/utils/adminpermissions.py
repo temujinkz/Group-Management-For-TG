@@ -22,7 +22,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 """
 
-from Exon import Abishnoi as AsuX
+from Hemal import Abishnoi as AsuX
 
 
 async def member_permissions(chat_id: int, user_id: int):

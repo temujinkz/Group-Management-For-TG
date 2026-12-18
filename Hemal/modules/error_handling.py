@@ -37,10 +37,10 @@ import requests
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, ParseMode, Update
 from telegram.ext import CallbackContext
 
-from Exon import DEV_USERS
-from Exon import LOG_GROUP_ID as ERROR_LOGS
-from Exon import dispatcher
-from Exon.modules.helper_funcs.decorators import Exoncmd
+from Hemal import DEV_USERS
+from Hemal import LOG_GROUP_ID as ERROR_LOGS
+from Hemal import dispatcher
+from Hemal.modules.helper_funcs.decorators import Exoncmd
 
 pretty_errors.mono()
 

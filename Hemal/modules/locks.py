@@ -35,19 +35,19 @@ from telegram.error import BadRequest
 from telegram.ext import CallbackContext, Filters
 from telegram.utils.helpers import mention_html
 
-import Exon.modules.sql.locks_sql as sql
-from Exon import LOGGER as log
-from Exon import dispatcher
-from Exon.modules.connection import connected
-from Exon.modules.helper_funcs.alternate import send_message, typing_action
-from Exon.modules.helper_funcs.anonymous import AdminPerms, user_admin
-from Exon.modules.helper_funcs.chat_status import can_delete, is_bot_admin
-from Exon.modules.helper_funcs.chat_status import user_admin as u_admin
-from Exon.modules.helper_funcs.chat_status import user_not_admin
-from Exon.modules.helper_funcs.decorators import Exoncmd as natsunagicmd
-from Exon.modules.helper_funcs.decorators import Exonmsg as natsunagimsg
-from Exon.modules.log_channel import loggable
-from Exon.modules.sql.approve_sql import is_approved
+import Hemal.modules.sql.locks_sql as sql
+from Hemal import LOGGER as log
+from Hemal import dispatcher
+from Hemal.modules.connection import connected
+from Hemal.modules.helper_funcs.alternate import send_message, typing_action
+from Hemal.modules.helper_funcs.anonymous import AdminPerms, user_admin
+from Hemal.modules.helper_funcs.chat_status import can_delete, is_bot_admin
+from Hemal.modules.helper_funcs.chat_status import user_admin as u_admin
+from Hemal.modules.helper_funcs.chat_status import user_not_admin
+from Hemal.modules.helper_funcs.decorators import Exoncmd as natsunagicmd
+from Hemal.modules.helper_funcs.decorators import Exonmsg as natsunagimsg
+from Hemal.modules.log_channel import loggable
+from Hemal.modules.sql.approve_sql import is_approved
 
 ad = AlphabetDetector()
 
@@ -569,7 +569,7 @@ __mod_name__ = "𝐋ᴏᴄᴋs"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

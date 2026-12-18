@@ -31,16 +31,16 @@ from telegram import ChatPermissions, Update
 from telegram.error import BadRequest, TelegramError
 from telegram.ext import CallbackContext
 
-from Exon import LOGGER
-from Exon.modules.helper_funcs.chat_status import (
+from Hemal import LOGGER
+from Hemal.modules.helper_funcs.chat_status import (
     bot_admin,
     dev_plus,
     is_bot_admin,
     is_user_ban_protected,
     is_user_in_chat,
 )
-from Exon.modules.helper_funcs.decorators import Exoncmd
-from Exon.modules.helper_funcs.extraction import extract_user_and_text
+from Hemal.modules.helper_funcs.decorators import Exoncmd
+from Hemal.modules.helper_funcs.extraction import extract_user_and_text
 
 RBAN_ERRORS = {
     "User is an administrator of the chat",
@@ -565,7 +565,7 @@ __mod_name__ = "𝐑-ᴄᴍᴅs"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

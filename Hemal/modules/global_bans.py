@@ -36,8 +36,8 @@ from telegram.error import BadRequest, TelegramError, Unauthorized
 from telegram.ext import CallbackContext, CommandHandler, Filters, MessageHandler
 from telegram.utils.helpers import mention_html
 
-import Exon.modules.no_sql.global_bans_db as gban_db
-from Exon import (
+import Hemal.modules.no_sql.global_bans_db as gban_db
+from Hemal import (
     DEMONS,
     DEV_USERS,
     DRAGONS,
@@ -51,15 +51,15 @@ from Exon import (
     dispatcher,
     sw,
 )
-from Exon.modules.helper_funcs.chat_status import (
+from Hemal.modules.helper_funcs.chat_status import (
     is_user_admin,
     support_plus,
     user_admin,
 )
-from Exon.modules.helper_funcs.decorators import Exonmsg
-from Exon.modules.helper_funcs.extraction import extract_user, extract_user_and_text
-from Exon.modules.helper_funcs.misc import send_to_list
-from Exon.modules.no_sql.users_db import get_user_com_chats
+from Hemal.modules.helper_funcs.decorators import Exonmsg
+from Hemal.modules.helper_funcs.extraction import extract_user, extract_user_and_text
+from Hemal.modules.helper_funcs.misc import send_to_list
+from Hemal.modules.no_sql.users_db import get_user_com_chats
 
 GBAN_ENFORCE_GROUP = 6
 
@@ -618,7 +618,7 @@ __mod_name__ = "𝐀-sᴘᴀᴍ"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

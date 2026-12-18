@@ -24,7 +24,7 @@ SOFTWARE.
 
 from asyncio import gather
 
-from Exon import aiohttpsession as session
+from Hemal import aiohttpsession as session
 
 
 async def get(url: str, *args, **kwargs):

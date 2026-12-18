@@ -31,7 +31,7 @@ import threading
 
 from sqlalchemy import Column, Integer, String, UnicodeText
 
-from Exon.modules.sql import BASE, SESSION
+from Hemal.modules.sql import BASE, SESSION
 
 
 class ClearCmd(BASE):

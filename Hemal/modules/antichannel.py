@@ -33,13 +33,13 @@ from telegram import ParseMode, TelegramError, Update
 from telegram.ext import CallbackContext, CommandHandler, MessageHandler
 from telegram.ext.filters import Filters
 
-import Exon.modules.sql.antilinkedchannel_sql as sql
-from Exon import SUPPORT_CHAT, TOKEN, dispatcher
-from Exon.modules.helper_funcs.anonymous import AdminPerms, user_admin
-from Exon.modules.helper_funcs.chat_status import bot_admin, bot_can_delete
-from Exon.modules.helper_funcs.chat_status import user_admin as u_admin
-from Exon.modules.helper_funcs.decorators import Exoncmd, Exonmsg
-from Exon.modules.sql import acm_sql
+import Hemal.modules.sql.antilinkedchannel_sql as sql
+from Hemal import SUPPORT_CHAT, TOKEN, dispatcher
+from Hemal.modules.helper_funcs.anonymous import AdminPerms, user_admin
+from Hemal.modules.helper_funcs.chat_status import bot_admin, bot_can_delete
+from Hemal.modules.helper_funcs.chat_status import user_admin as u_admin
+from Hemal.modules.helper_funcs.decorators import Exoncmd, Exonmsg
+from Hemal.modules.sql import acm_sql
 
 
 @Exoncmd(command="antilinkedchan", group=112)
@@ -231,7 +231,7 @@ __mod_name__ = "𝐀-ᴄʜᴀɴɴᴇʟ"
 # ғᴏʀ ʜᴇʟᴘ ᴍᴇɴᴜ
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

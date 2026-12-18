@@ -35,15 +35,15 @@ from telegram import InlineKeyboardButton, InlineKeyboardMarkup, ParseMode, Upda
 from telegram.ext import CallbackContext
 from telegram.utils.helpers import mention_html
 
-import Exon.modules.sql.welcome_sql as sql
-from Exon import LOGGER as log
-from Exon.modules.cron_jobs import j
-from Exon.modules.helper_funcs.anonymous import AdminPerms
-from Exon.modules.helper_funcs.anonymous import resolve_user as res_user
-from Exon.modules.helper_funcs.anonymous import user_admin as u_admin
-from Exon.modules.helper_funcs.chat_status import connection_status, user_admin_no_reply
-from Exon.modules.helper_funcs.decorators import Exoncallback, Exoncmd
-from Exon.modules.log_channel import loggable
+import Hemal.modules.sql.welcome_sql as sql
+from Hemal import LOGGER as log
+from Hemal.modules.cron_jobs import j
+from Hemal.modules.helper_funcs.anonymous import AdminPerms
+from Hemal.modules.helper_funcs.anonymous import resolve_user as res_user
+from Hemal.modules.helper_funcs.anonymous import user_admin as u_admin
+from Hemal.modules.helper_funcs.chat_status import connection_status, user_admin_no_reply
+from Hemal.modules.helper_funcs.decorators import Exoncallback, Exoncmd
+from Hemal.modules.log_channel import loggable
 
 
 def get_time(time: str) -> int:
@@ -291,7 +291,7 @@ def raidtime(update: Update, context: CallbackContext) -> Optional[str]:
 
 # ғᴏʀ ʜᴇʟᴘ ᴍᴇɴᴜ
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

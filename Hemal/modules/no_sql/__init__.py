@@ -28,11 +28,14 @@ SOFTWARE.
 #     GITHUB :- Abishnoi69 ""
 
 
+import sys
+
 from motor.motor_asyncio import AsyncIOMotorClient as MongoCli
 from pymongo import MongoClient, collection
+from pymongo.errors import PyMongoError
 
-from Exon import DB_NAME
-from Exon import MONGO_URI as MONGO_DB_URI
+from Hemal import DB_NAME
+from Hemal import MONGO_URI as MONGO_DB_URI
 
 mongo = MongoCli(MONGO_DB_URI)
 Asudb = mongo.ExonRobot_
@@ -40,7 +43,7 @@ Asudb = mongo.ExonRobot_
 try:
     client = MongoClient(MONGO_DB_URI)
 except PyMongoError:
-    exiter(1)
+    sys.exit(1)
 main_db = client[DB_NAME]
 
 AsuXdb = main_db

@@ -27,7 +27,10 @@ SOFTWARE.
 #     UPDATE   :- Abishnoi_bots
 #     GITHUB :- AshokShau ""
 
+import json
 import os
+
+import requests
 
 from gpytranslate import SyncTranslator
 from gtts import gTTS
@@ -40,9 +43,9 @@ from telegram import (
 )
 from telegram.ext import CallbackContext
 
-from Exon import dispatcher
-from Exon.modules.disable import DisableAbleCommandHandler
-from Exon.modules.helper_funcs.alternate import send_action, typing_action
+from Hemal import dispatcher
+from Hemal.modules.disable import DisableAbleCommandHandler
+from Hemal.modules.helper_funcs.alternate import send_action, typing_action
 
 trans = SyncTranslator()
 
@@ -169,7 +172,7 @@ __mod_name__ = "𝐓ʀᴀɴsʟᴀᴛᴏʀ"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

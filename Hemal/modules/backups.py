@@ -35,20 +35,20 @@ from telegram import ParseMode
 from telegram.error import BadRequest
 from telegram.ext import CommandHandler
 
-# from Exon.modules.sql import warns_sql as warnssql
-import Exon.modules.sql.blacklist_sql as blacklistsql
-# from Exon.modules.sql import cust_filters_sql as filtersql
+# from Hemal.modules.sql import warns_sql as warnssql
+import Hemal.modules.sql.blacklist_sql as blacklistsql
+# from Hemal.modules.sql import cust_filters_sql as filtersql
 # import Exon.modules.sql.welcome_sql as welcsql
-import Exon.modules.sql.locks_sql as locksql
-import Exon.modules.sql.notes_sql as sql
-# from Exon.modules.rules import get_rules
-import Exon.modules.sql.rules_sql as rulessql
-from Exon import JOIN_LOGGER, LOGGER, OWNER_ID, SUPPORT_CHAT, dispatcher
-from Exon.__main__ import DATA_IMPORT
-from Exon.modules.connection import connected
-from Exon.modules.helper_funcs.alternate import typing_action
-from Exon.modules.helper_funcs.chat_status import user_admin
-from Exon.modules.sql import disable_sql as disabledsql
+import Hemal.modules.sql.locks_sql as locksql
+import Hemal.modules.sql.notes_sql as sql
+# from Hemal.modules.rules import get_rules
+import Hemal.modules.sql.rules_sql as rulessql
+from Hemal import JOIN_LOGGER, LOGGER, OWNER_ID, SUPPORT_CHAT, dispatcher
+from Hemal.__main__ import DATA_IMPORT
+from Hemal.modules.connection import connected
+from Hemal.modules.helper_funcs.alternate import typing_action
+from Hemal.modules.helper_funcs.chat_status import user_admin
+from Hemal.modules.sql import disable_sql as disabledsql
 
 
 @user_admin
@@ -364,7 +364,7 @@ dispatcher.add_handler(EXPORT_HANDLER)
 
 # ғᴏʀ ʜᴇʟᴘ ᴍᴇɴᴜ
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

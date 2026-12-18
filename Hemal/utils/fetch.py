@@ -22,7 +22,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 """
 
-from Exon import aiohttpsession
+from Hemal import aiohttpsession
 
 headers = {
     "Accept": "application/json",

@@ -48,10 +48,11 @@ from telegram.ext import CallbackContext, CommandHandler
 from telegram.ext.callbackqueryhandler import CallbackQueryHandler
 from telethon import events
 
-from Exon import DEV_USERS, OWNER_ID, dispatcher, telethn, updater
-from Exon.modules.helper_funcs.alternate import typing_action
-from Exon.modules.helper_funcs.chat_status import dev_plus
-from Exon.modules.helper_funcs.filters import CustomFilters
+import Hemal
+from Hemal import DEV_USERS, OWNER_ID, dispatcher, telethn, updater
+from Hemal.modules.helper_funcs.alternate import typing_action
+from Hemal.modules.helper_funcs.chat_status import dev_plus
+from Hemal.modules.helper_funcs.filters import CustomFilters
 
 
 def leave_cb(update: Update, context: CallbackContext):
@@ -71,13 +72,13 @@ def leave_cb(update: Update, context: CallbackContext):
 def allow_groups(update: Update, context: CallbackContext):
     args = context.args
     if not args:
-        state = "off" if Exon.ALLOW_CHATS else "Lockdown is " + "on"
+        state = "off" if Hemal.ALLOW_CHATS else "Lockdown is " + "on"
         update.effective_message.reply_text(f"Current state: {state}")
         return
     if args[0].lower() in ["off", "no"]:
-        Exon.ALLOW_CHATS = True
+        Hemal.ALLOW_CHATS = True
     elif args[0].lower() in ["yes", "on"]:
-        Exon.ALLOW_CHATS = False
+        Hemal.ALLOW_CHATS = False
     else:
         update.effective_message.reply_text("Format: /lockdown Yes/No or Off/On")
         return
@@ -251,7 +252,7 @@ __handlers__ = [
 # ғᴏʀ ʜᴇʟᴘ ᴍᴇɴᴜ
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

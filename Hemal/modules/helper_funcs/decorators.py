@@ -32,9 +32,9 @@ from telegram.ext import (
 )
 from telegram.ext.filters import MessageFilter
 
-from Exon import LOGGER
-from Exon import dispatcher as n
-from Exon.modules.disable import DisableAbleCommandHandler, DisableAbleMessageHandler
+from Hemal import LOGGER
+from Hemal import dispatcher as n
+from Hemal.modules.disable import DisableAbleCommandHandler, DisableAbleMessageHandler
 
 
 class ExonTelegramHandler:

@@ -43,9 +43,9 @@ from telethon.tl.types import (
     ChatBannedRights,
 )
 
-from Exon import *
-from Exon import LOGGER
-from Exon.events import register
+from Hemal import *
+from Hemal import LOGGER
+from Hemal.events import register
 
 CMD_HELP = "/ !"
 
@@ -216,7 +216,7 @@ __mod_name__ = "𝐔ᴀʟʟ"
 # ғᴏʀ ʜᴇʟᴘ ᴍᴇɴᴜ
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

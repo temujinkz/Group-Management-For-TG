@@ -27,12 +27,14 @@ SOFTWARE.
 #     UPDATE   :- Abishnoi_bots
 #     GITHUB :- AshokShau ""
 
+import os
+
 from pyrogram import filters
 from pyrogram.types import Message
 
-from Exon import Abishnoi as app
-from Exon import DEV_USERS
-from Exon.utils.sections import section
+from Hemal import Abishnoi as app
+from Hemal import DEV_USERS
+from Hemal.utils.sections import section
 
 
 async def get_user_info(user, already=False):
@@ -146,7 +148,7 @@ __mod_name__ = "𝐂ɪɴғᴏ"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

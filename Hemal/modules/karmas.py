@@ -32,9 +32,9 @@ import asyncio
 
 from pyrogram import filters
 
-from Exon import Abishnoi as abishnoi
-from Exon import OWNER_ID
-from Exon.modules.no_sql.karma_db import (
+from Hemal import Abishnoi as abishnoi
+from Hemal import OWNER_ID
+from Hemal.modules.no_sql.karma_db import (
     alpha_to_int,
     get_karma,
     get_karmas,
@@ -158,7 +158,7 @@ async def command_karma(_, message):
             if limit > 9:
                 break
             try:
-                user = await app.get_users(int(user_idd))
+                user = await abishnoi.get_users(int(user_idd))
                 await asyncio.sleep(0.8)
             except Exception:
                 continue

@@ -31,10 +31,11 @@ from pyrogram import filters
 from telegram import Chat, ChatMember, ParseMode, TelegramError, Update, User
 from telegram.ext import CallbackContext
 
-from Exon import (
+from Hemal import (
     DEL_CMDS,
     DEMONS,
     DEV_USERS,
+    MOD_USERS,
     DRAGONS,
     SUPPORT_CHAT,
     TIGERS,
@@ -110,7 +111,7 @@ def is_user_mod(update: Update, user_id: int, member: ChatMember = None) -> bool
     msg = update.effective_message
     if (
             chat.type == "private"
-            or user_id in MOD_USERS
+            or str(user_id) in MOD_USERS.split()
             or user_id in DEMONS
             or user_id in DEV_USERS
             or chat.all_members_are_administrators
@@ -265,7 +266,7 @@ def stats_plus(func):
                 "Yuzuki stats is just for Dev User",
             )
 
-    return is_sudo_plus_func
+    return is_stats_plus_func
 
 
 def support_plus(func):
@@ -615,6 +616,6 @@ def check_perms(update: Update, type: str):
 
 
 # Workaround for circular import with connection.py
-from Exon.modules import connection
+from Hemal.modules import connection
 
 connected = connection.connected

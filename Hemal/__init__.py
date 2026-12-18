@@ -108,7 +108,7 @@ ARQ_API_URL = "http://arq.hamker.in"
 ARQ_API_KEY = Config.ARQ_API_KEY
 CUSTOM_CMD = "!"
 GENIUS_API_TOKEN = "gIgMyTXuwJoY9VCPNwKdb_RUOA_9mCMmRlbrrdODmNvcpslww_2RIbbWOB8YdBW9"
-MOD_USERS = "5938660179"
+MOD_USERS = environ.get("MOD_USERS", "")  # space-separated user ids
 BACKUP_PASS = 1
 WHITELIST_CHATS = []
 BL_CHATS = []
@@ -124,7 +124,7 @@ else:
         sw = None
         LOGGER.warning("ᴄᴀɴ'ᴛ ᴄᴏɴɴᴇᴄᴛ ᴛᴏ sᴘᴀᴍᴡᴀᴛᴄʜ!")
 
-from Exon.modules.sql import SESSION
+from Hemal.modules.sql import SESSION
 
 telegraph = Telegraph()
 telegraph.create_account(short_name="Exon")
@@ -215,18 +215,18 @@ async def eor(msg: Message, **kwargs):
     return await func(**{k: v for k, v in kwargs.items() if k in spec})
 
 
-from Exon.modules.helper_funcs.handlers import CustomMessageHandler, CustomRegexHandler
+from Hemal.modules.helper_funcs.handlers import CustomMessageHandler, CustomRegexHandler
 
 tg.RegexHandler = CustomRegexHandler
 tg.MessageHandler = CustomMessageHandler
 
-from Exon.modules.helper_funcs.handlers import CustomCommandHandler
+from Hemal.modules.helper_funcs.handlers import CustomCommandHandler
 
 if CUSTOM_CMD and len(CUSTOM_CMD) >= 1:
     tg.CommandHandler = CustomCommandHandler
 
 try:
-    from Exon.antispam import antispam_cek_user, antispam_restrict_user, detect_user
+    from Hemal.antispam import antispam_cek_user, antispam_restrict_user, detect_user
 
     LOGGER.info("ɴᴏᴛᴇ: ᴀɴᴛɪsᴘᴀᴍ ʟᴏᴀᴅᴇᴅ!")
     antispam_module = True

@@ -29,7 +29,7 @@ SOFTWARE.
 
 import sys
 
-from Exon import LOAD, LOGGER, NO_LOAD
+from Hemal import LOAD, LOGGER, NO_LOAD
 
 
 def __list_all_modules():

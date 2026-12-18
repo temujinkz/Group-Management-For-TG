@@ -50,9 +50,9 @@ from telegram import (
 from telegram.ext import CallbackContext, CallbackQueryHandler, CommandHandler
 from telegram.utils.helpers import mention_html
 
-from Exon import dispatcher
-from Exon import telethn as bot
-from Exon.events import register as asux
+from Hemal import dispatcher
+from Hemal import telethn as bot
+from Hemal.events import register as asux
 
 combot_stickers_url = "https://combot.org/telegram/stickers?q="
 
@@ -1009,7 +1009,7 @@ __mod_name__ = "𝐒ᴛɪᴄᴋᴇʀ"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

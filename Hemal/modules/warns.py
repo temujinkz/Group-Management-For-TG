@@ -52,25 +52,25 @@ from telegram.ext import (
 )
 from telegram.utils.helpers import mention_html
 
-from Exon import TIGERS, WOLVES, dispatcher
-from Exon.modules.disable import DisableAbleCommandHandler
-from Exon.modules.helper_funcs.chat_status import (
+from Hemal import TIGERS, WOLVES, dispatcher
+from Hemal.modules.disable import DisableAbleCommandHandler
+from Hemal.modules.helper_funcs.chat_status import (
     bot_admin,
     can_restrict,
     is_user_admin,
     user_admin_no_reply,
 )
-from Exon.modules.helper_funcs.extraction import (
+from Hemal.modules.helper_funcs.extraction import (
     extract_text,
     extract_user,
     extract_user_and_text,
 )
-from Exon.modules.helper_funcs.filters import CustomFilters
-from Exon.modules.helper_funcs.misc import split_message
-from Exon.modules.helper_funcs.string_handling import split_quotes
-from Exon.modules.log_channel import loggable
-from Exon.modules.sql import warns_sql as sql
-from Exon.modules.sql.approve_sql import is_approved
+from Hemal.modules.helper_funcs.filters import CustomFilters
+from Hemal.modules.helper_funcs.misc import split_message
+from Hemal.modules.helper_funcs.string_handling import split_quotes
+from Hemal.modules.log_channel import loggable
+from Hemal.modules.sql import warns_sql as sql
+from Hemal.modules.sql.approve_sql import is_approved
 from ..modules.helper_funcs.anonymous import AdminPerms, user_admin
 
 WARN_HANDLER_GROUP = 9
@@ -283,7 +283,7 @@ def warns(update: Update, context: CallbackContext):
             text = (
                 f"➻ ᴛʜɪꜱ ᴜꜱᴇʀ ʜᴀꜱ {num_warns}/{limit} ᴡᴀʀɴꜱ, ꜰᴏʀ ᴛʜᴇ ꜰᴏʟʟᴏᴡɪɴɢ ʀᴇᴀꜱᴏɴ:"
             )
-            for reason in reason:
+            for reason in reasons:
                 text += f"\n • {reason}"
 
             msgs = split_message(text)
@@ -571,7 +571,7 @@ __mod_name__ = "𝐖ᴀʀɴs"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

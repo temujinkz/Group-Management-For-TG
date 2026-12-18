@@ -41,9 +41,9 @@ from carbonnow import Carbon
 from pyrogram.types import Message
 from wget import download
 
-from Exon.utils import aiodownloader
-from Exon.utils.dbfunctions import start_restart_stage
-from Exon.utils.fetch import fetch
+from Hemal.utils import aiodownloader
+from Hemal.utils.dbfunctions import start_restart_stage
+from Hemal.utils.fetch import fetch
 
 """
 Just import 'downloader' anywhere and do downloader.download() to

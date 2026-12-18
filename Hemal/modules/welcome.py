@@ -45,23 +45,23 @@ from telegram.error import BadRequest, TelegramError
 from telegram.ext import CallbackContext, Filters
 from telegram.utils.helpers import escape_markdown, mention_html, mention_markdown
 
-import Exon.modules.sql.log_channel_sql as logsql
-import Exon.modules.sql.welcome_sql as sql
-from Exon import DEMONS, DEV_USERS, DRAGONS, LOGGER, OWNER_ID
-from Exon import SUPPORT_CHAT as AbishnoiMF
-from Exon import WOLVES, dispatcher, sw
-from Exon.modules.helper_funcs.anonymous import AdminPerms, user_admin
-from Exon.modules.helper_funcs.chat_status import is_user_ban_protected
-from Exon.modules.helper_funcs.chat_status import user_admin as u_admin
-from Exon.modules.helper_funcs.decorators import Exoncallback, Exoncmd, Exonmsg
-from Exon.modules.helper_funcs.misc import build_keyboard, revert_buttons
-from Exon.modules.helper_funcs.msg_types import get_welcome_type
-from Exon.modules.helper_funcs.string_handling import (
+import Hemal.modules.sql.log_channel_sql as logsql
+import Hemal.modules.sql.welcome_sql as sql
+from Hemal import DEMONS, DEV_USERS, DRAGONS, LOGGER, OWNER_ID
+from Hemal import SUPPORT_CHAT as AbishnoiMF
+from Hemal import WOLVES, dispatcher, sw
+from Hemal.modules.helper_funcs.anonymous import AdminPerms, user_admin
+from Hemal.modules.helper_funcs.chat_status import is_user_ban_protected
+from Hemal.modules.helper_funcs.chat_status import user_admin as u_admin
+from Hemal.modules.helper_funcs.decorators import Exoncallback, Exoncmd, Exonmsg
+from Hemal.modules.helper_funcs.misc import build_keyboard, revert_buttons
+from Hemal.modules.helper_funcs.msg_types import get_welcome_type
+from Hemal.modules.helper_funcs.string_handling import (
     escape_invalid_curly_brackets,
     markdown_parser,
 )
-from Exon.modules.log_channel import loggable
-from Exon.modules.no_sql.global_bans_db import is_user_gbanned
+from Hemal.modules.log_channel import loggable
+from Hemal.modules.no_sql.global_bans_db import is_user_gbanned
 
 VALID_WELCOME_FORMATTERS = [
     "first",
@@ -1305,7 +1305,7 @@ def __chat_settings__(chat_id, user_id):
 
 
 # ғᴏʀ ʜᴇʟᴘ ᴍᴇɴᴜ
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def wlc_m_help(update: Update, context: CallbackContext):

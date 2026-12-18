@@ -28,8 +28,8 @@ from enum import Enum
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, ParseMode, Update
 from telegram.ext import CallbackContext
 
-from Exon import DEV_USERS, DRAGONS, dispatcher
-from Exon.modules.helper_funcs.decorators import Exoncallback
+from Hemal import DEV_USERS, DRAGONS, dispatcher
+from Hemal.modules.helper_funcs.decorators import Exoncallback
 
 
 class AdminPerms(Enum):

@@ -47,8 +47,8 @@ from telegram.error import BadRequest, TelegramError, Unauthorized
 from telegram.ext import CallbackContext, CallbackQueryHandler, CommandHandler
 from telegram.utils.helpers import mention_html, mention_markdown
 
-import Exon.modules.sql.feds_sql as sql
-from Exon import (
+import Hemal.modules.sql.feds_sql as sql
+from Hemal import (
     DRAGONS,
     EVENT_LOGS,
     LOGGER,
@@ -58,16 +58,16 @@ from Exon import (
     WOLVES,
     dispatcher,
 )
-from Exon.modules.disable import DisableAbleCommandHandler
-from Exon.modules.helper_funcs.alternate import send_message
-from Exon.modules.helper_funcs.chat_status import is_user_admin
-from Exon.modules.helper_funcs.decorators import Exoncallback
-from Exon.modules.helper_funcs.extraction import (
+from Hemal.modules.disable import DisableAbleCommandHandler
+from Hemal.modules.helper_funcs.alternate import send_message
+from Hemal.modules.helper_funcs.chat_status import is_user_admin
+from Hemal.modules.helper_funcs.decorators import Exoncallback
+from Hemal.modules.helper_funcs.extraction import (
     extract_unt_fedban,
     extract_user,
     extract_user_fban,
 )
-from Exon.modules.helper_funcs.string_handling import markdown_parser
+from Hemal.modules.helper_funcs.string_handling import markdown_parser
 
 # Hello bot owner, I spended for feds many hours of my life, Please don't remove this if you still respect MrYacha and peaktogoo and AyraHikari too
 # Federation by MrYacha 2018-2019
@@ -144,7 +144,7 @@ def new_fed(update: Update, context: CallbackContext):
             parse_mode=ParseMode.MARKDOWN,
         )
         try:
-            bot.send_message(
+            context.bot.send_message(
                 EVENT_LOGS,
                 f"New Federation: <b>{fed_name}</b>\nID: <pre>{fed_id}</pre>",
                 parse_mode=ParseMode.HTML,
@@ -2133,7 +2133,7 @@ def fed_user_help(update: Update, context: CallbackContext):
 
 __mod_name__ = "𝐅ᴇᴅs "
 
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def fed_owner_help(update: Update, context: CallbackContext):

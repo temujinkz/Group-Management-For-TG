@@ -52,8 +52,8 @@ from telethon import events
 from telethon.tl.functions.channels import GetFullChannelRequest
 from telethon.tl.types import ChannelParticipantsAdmins
 
-import Exon.modules.sql.userinfo_sql as sql
-from Exon import (
+import Hemal.modules.sql.userinfo_sql as sql
+from Hemal import (
     DEMONS,
     DEV_USERS,
     DRAGONS,
@@ -65,14 +65,14 @@ from Exon import (
     dispatcher,
     sw,
 )
-from Exon import telethn as Exon
-from Exon.__main__ import STATS, TOKEN, USER_INFO
-from Exon.modules.helper_funcs.chat_status import sudo_plus
-from Exon.modules.helper_funcs.decorators import Exoncallback, Exoncmd
-from Exon.modules.helper_funcs.extraction import extract_user
-from Exon.modules.no_sql.global_bans_db import is_user_gbanned
-from Exon.modules.no_sql.users_db import get_user_num_chats
-from Exon.modules.sql import SESSION
+from Hemal import telethn as Exon
+from Hemal.__main__ import STATS, TOKEN, USER_INFO
+from Hemal.modules.helper_funcs.chat_status import sudo_plus
+from Hemal.modules.helper_funcs.decorators import Exoncallback, Exoncmd
+from Hemal.modules.helper_funcs.extraction import extract_user
+from Hemal.modules.no_sql.global_bans_db import is_user_gbanned
+from Hemal.modules.no_sql.users_db import get_user_num_chats
+from Hemal.modules.sql import SESSION
 
 
 def no_by_per(totalhp, percentage):
@@ -449,7 +449,7 @@ def set_about_me(update: Update, context: CallbackContext):
     user_id = message.from_user.id
     if user_id in [777000, 1087968824]:
         message.reply_text("Error! Unauthorized")
-        ᴛ
+        return
     bot = context.bot
     if message.reply_to_message:
         repl_message = message.reply_to_message
@@ -577,7 +577,7 @@ def about_bio(update: Update, context: CallbackContext):
 
         if (
                 user_id == bot.id
-                and sender_id not in SUDO_USERS
+                and sender_id not in DRAGONS
                 and sender_id not in DEV_USERS
         ):
             message.reply_text(
@@ -661,7 +661,7 @@ __mod_name__ = "𝐈ɴғᴏ "
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):

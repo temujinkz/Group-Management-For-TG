@@ -23,20 +23,20 @@ A feature‑rich Telegram bot for managing groups at scale. Anti‑flood, anti�
 
 ## Configuration
 
-Copy `sample.env` to `.env` and fill in:
+Copy `sample.env` to `.env` and fill in your own values:
 
-```bash
-API_ID=               # from my.telegram.org
-API_HASH=
-TOKEN=                # bot token from @BotFather
-OWNER_ID=             # your Telegram user id
-OWNER_USERNAME=
-SUPPORT_CHAT=
-LOGGER_ID=            # private channel id for logs
-DEV_USERS=
-MONGO_DB_URI=
-DATABASE_URL=         # PostgreSQL
-```
+| Variable | What it is |
+|---|---|
+| `API_ID`, `API_HASH` | Telegram API credentials from [my.telegram.org](https://my.telegram.org) |
+| `TOKEN` | Bot token from [@BotFather](https://t.me/BotFather) |
+| `OWNER_ID`, `OWNER_USERNAME` | You, the bot owner |
+| `SUPPORT_CHAT` | Group users are pointed to for help |
+| `LOGGER_ID` | Private channel id where the bot posts logs |
+| `DEV_USERS`, `MOD_USERS` | Space-separated user ids with developer / moderator access |
+| `MONGO_DB_URI` | MongoDB connection string |
+| `DATABASE_URL` | PostgreSQL connection string |
+
+Optional keys (SpamWatch, ARQ, etc.) are read in `config.py`.
 
 ## Run
 
@@ -80,4 +80,4 @@ See `LICENSE`.
 
 ## Credits
 
-Adapted from an open-source Telegram group-management bot. Original copyright notices are kept in `LICENSE` and `Hemal/modules/ABISHNOI COPYRIGHT ©` (MIT, AshokShau and contributors).
+Based on [AshokShau/ExonRobot](https://github.com/AshokShau/ExonRobot) (MIT). The original copyright notices are kept in `LICENSE` and `Hemal/modules/ABISHNOI COPYRIGHT ©`. The package was renamed from `Exon` to `Hemal`; every import now uses the new name, so `python -m Hemal` starts the bot.

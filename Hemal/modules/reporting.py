@@ -5,12 +5,12 @@ from telegram.error import BadRequest, Unauthorized
 from telegram.ext import CallbackContext, Filters
 from telegram.utils.helpers import mention_html
 
-import Exon.modules.sql.log_channel_sql as logsql
-from Exon import DRAGONS, LOGGER, TIGERS, WOLVES
-from Exon.modules.helper_funcs.chat_status import user_not_admin
-from Exon.modules.helper_funcs.decorators import Exoncallback, Exoncmd, Exonmsg
-from Exon.modules.log_channel import loggable
-from Exon.modules.sql import reporting_sql as sql
+import Hemal.modules.sql.log_channel_sql as logsql
+from Hemal import DRAGONS, LOGGER, TIGERS, WOLVES
+from Hemal.modules.helper_funcs.chat_status import user_not_admin
+from Hemal.modules.helper_funcs.decorators import Exoncallback, Exoncmd, Exonmsg
+from Hemal.modules.log_channel import loggable
+from Hemal.modules.sql import reporting_sql as sql
 from ..modules.helper_funcs.anonymous import AdminPerms, user_admin
 
 REPORT_GROUP = 12
@@ -83,7 +83,7 @@ def report(update: Update, context: CallbackContext) -> str:
             try:
                 reported += f'<a href="tg://user?id={admin.user.id}">\u2063</a>'
             except BadRequest:
-                log.exception("ᴇxᴄᴇᴘᴛɪᴏɴ ᴡʜɪʟᴇ ʀᴇᴘᴏʀᴛɪɴɢ ᴜsᴇʀ")
+                LOGGER.exception("ᴇxᴄᴇᴘᴛɪᴏɴ ᴡʜɪʟᴇ ʀᴇᴘᴏʀᴛɪɴɢ ᴜsᴇʀ")
         message.reply_text(reported, parse_mode=ParseMode.HTML)
 
     if chat and message.reply_to_message and sql.chat_should_report(chat.id):
@@ -283,7 +283,7 @@ __mod_name__ = "𝐑ᴇᴘᴏʀᴛ"
 
 
 # """
-from Exon.modules.language import gs
+from Hemal.modules.language import gs
 
 
 def get_help(chat):
