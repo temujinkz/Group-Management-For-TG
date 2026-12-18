@@ -77,3 +77,7 @@ okteto-pipeline.yml
 ## License
 
 See `LICENSE`.
+
+## Credits
+
+Adapted from an open-source Telegram group-management bot. Original copyright notices are kept in `LICENSE` and `Hemal/modules/ABISHNOI COPYRIGHT ©` (MIT, AshokShau and contributors).
